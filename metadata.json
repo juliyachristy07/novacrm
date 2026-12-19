@@ -1,0 +1,6 @@
+{
+  "name": "NOVACRM",
+  "description": "AI-powered Customer Relationship Management platform for modern businesses, sales teams, and freelancers. Manage relationships and accelerate growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
